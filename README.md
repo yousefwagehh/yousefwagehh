@@ -1,6 +1,6 @@
 <h1 align="center">Software Developer &amp; Graphic Designer | Web, Mobile &amp; Visual Identity</h1>
 <p align="center">Useful tools. Clear interfaces. Thoughtful visuals.</p>
-<p align="center"><a href="https://jozevvv.vercel.app/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/yousefwageh/">LinkedIn</a></p>
+<p align="center"><a href="https://yousefwageh.vercel.app/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/yousefwageh/">LinkedIn</a></p>
 
 ## Programming
 
@@ -32,7 +32,7 @@ Firebase Authentication · Cloud Firestore · Riverpod · Provider
 
 **Photoshop · Illustrator · Figma · CapCut**
 
-[Explore my design work](https://jozevvv.vercel.app/)
+[Explore my design work](https://yousefwageh.vercel.app/)
 
 ---
 
