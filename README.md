@@ -19,6 +19,8 @@ Responsive and RTL interfaces · Authentication · Content management · Local p
 
 Firebase Authentication · Cloud Firestore · Riverpod · Provider
 
+**Recent projects:** Masreefy, a Flutter expense tracker with Firebase Authentication and Firestore; Hotel & Trip, a hotel booking app designed and prototyped in Figma; Office Network, a two-floor office network built in Cisco Packet Tracer; Cafeteria Simulation, an AnyLogic model of a cafeteria flow.
+
 ## Graphic Design
 
 **4+ years** creating brand identities, logos, advertising and social media design. I work with layout, typography and color to give each message a clear visual direction.
